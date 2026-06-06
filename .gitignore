@@ -1,0 +1,14 @@
+.gradle/
+build/
+target/
+
+MODRINTH.md
+
+*.log
+*.tmp
+*.replay.tmp
+*.replay.lz4
+
+.idea/
+*.iml
+.vscode/

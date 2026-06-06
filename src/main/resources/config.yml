@@ -1,0 +1,16 @@
+storage:
+  flush-interval-seconds: 30
+  compression: lz4
+
+auto-delete:
+  enabled: true
+  keep-full-quality-hours: 24
+  keep-low-quality-days: 7
+  delete-after-days: 30
+
+recording:
+  excluded-entity-names:
+    - "shopkeeper"
+  excluded-entity-uuids: []
+
+prefix: "&8[&bGlobalReplay&8]&r "

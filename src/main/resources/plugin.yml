@@ -1,0 +1,36 @@
+name: GlobalReplay
+version: 0.1.0
+main: dev.bentianjia.globalreplay.GlobalReplayPlugin
+api-version: '1.20'
+author: bentianjia
+description: Continuous background replay recorder with isolated parallel-world playback.
+softdepend:
+  - packetevents
+  - Citizens
+  - Shopkeepers
+  - MythicMobs
+  - LuckPerms
+  - NPCLib
+libraries:
+  - org.lz4:lz4-java:1.8.1
+commands:
+  replay:
+    description: GlobalReplay replay recording and playback commands.
+    usage: /replay <enter|pause|speed|goto|focus|exit|list|reload>
+    permission: globalreplay.enter
+permissions:
+  globalreplay.enter:
+    description: Allows entering replay worlds and controlling replay playback.
+    default: op
+  globalreplay.enter.others:
+    description: Allows viewing replay data for other players.
+    default: op
+  globalreplay.admin:
+    description: Grants all GlobalReplay permissions.
+    default: op
+    children:
+      globalreplay.enter: true
+      globalreplay.enter.others: true
+  globalreplay.exempt:
+    description: Prevents the account from being recorded.
+    default: false
